@@ -7,7 +7,7 @@ def generate_synthetic_company_data(
 )-> pd.DataFrame:
     rng = np.random.default_rng(seed)
     start_date = "2023-01"
-    months = pd.date_range(start=start_date, periods=24, freq='M').strftime('%Y-%m')
+    months = pd.date_range(start=start_date, periods=24, freq='ME').strftime('%Y-%m')
 
 
     # ─── Financial ──────────────────────────────────────────────────
